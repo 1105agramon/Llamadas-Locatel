@@ -152,7 +152,7 @@ function actualizarGuiones() {
 <span class="text-action">(Haces el proceso en tu sistema. Si tardas más de 1 minuto, puedes regresar a la línea rápido y decir: "Sigo con usted, sigo trabajando en su solicitud").</span><br><br>
 
 <span class="text-action">4. Confirmación del trámite exitoso</span><br><br>
-<span class="text-read">Le agradezco mucho su tiempo de espera. Le informo que el proceso ha concluido de manera exitosa. Su ${tipoContactoCorto} ya quedó liberado y ha sido vinculado correctamente a su cuenta. A partir de este momento ya puede utilizarlo sin ningún inconveniente.</span><br><br>
+<span class="text-read">Le agradezco mucho su tiempo de espera. Le informo que el proceso ha concluido de manera exitosa. Su ${tipoContactoCorto} ya quedó liberado y ha sido vinculado correctamente a su cuenta. A partir de este momento ya puede utilizarlo sin ningún inconveniente. Le comento que le debe de llegar el enlace correspondiente a su ${tipoContactoCorto}</span><br><br>
 
 <span class="text-action">5. Cierre y Despedida</span><br><br>
 <span class="text-read">¿Hay alguna otra duda o pregunta en la que le pueda apoyar el día de hoy?</span><br><br>
