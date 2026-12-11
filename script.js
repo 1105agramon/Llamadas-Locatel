@@ -138,7 +138,7 @@ function actualizarGuiones() {
 <span class="text-read">${saludoCompleto}.<br>Me comunico de *0311 Locatel, mi nombre es ${nombreOperador}. ¿Tengo el gusto de comunicarme con ${nombreSol}?</span><br><br>
 
 <span class="text-action">2. Motivo de la llamada y Explicación del problema</span><br><br>
-<span class="text-read">Mucho gusto. El motivo de mi llamada es para darle seguimiento a su solicitud sobre la actualización de sus medios de contacto. Verificando en el sistema, detectamos que el ${tipoContacto} que desea registrar se encuentra actualmente vinculado a la cuenta de un tercero.<br>
+<span class="text-read">Mucho gusto. El motivo de mi llamada es para darle seguimiento a su solicitud sobre la actualización de sus medios de contacto. De acuerdo con su reporte y verificando en el sistema, nos consta que el ${tipoContacto} que desea registrar se encuentra actualmente vinculado a la cuenta de un tercero.<br>
 ¿Conoce a: ${nombreTer}?</span><br><br>
 
 <span class="text-action">3. Acción a realizar (Desvinculación y Vinculación)</span><br><br>
@@ -167,7 +167,7 @@ function actualizarGuiones() {
 
 <span class="text-action">2. Motivo de la llamada y Explicación del problema</span><br><br>
 <span class="text-action">(Una vez que confirme su nombre)</span><br>
-<span class="text-read">Mucho gusto. El motivo de mi llamada es para darle seguimiento a su reporte sobre la creación de su Cuenta Llave CDMX. Verificando en el sistema, detectamos que el motivo por el cual la página no le permite continuar con su registro es porque su ${tipoContacto} se encuentra vinculado actualmente a la cuenta de una tercera persona.<br>
+<span class="text-read">Mucho gusto. El motivo de mi llamada es para darle seguimiento a su reporte sobre la creación de su Cuenta Llave CDMX. De acuerdo con su reporte y verificando en el sistema, el motivo por el cual la página no le permite continuar con su registro es porque su ${tipoContacto} se encuentra vinculado actualmente a la cuenta de una tercera persona.<br>
 ¿Conoce a: ${nombreTer}?</span><br><br>
 
 <span class="text-action">3. Acción a realizar (Desvinculación)</span><br><br>
